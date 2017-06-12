@@ -1,7 +1,7 @@
-## 타임라인
-
-
-[[ images/timeline.png ]]
+## 구성원
+* 최아영: [miru2533](https://github.com/miru2533)
+* 이창훈: [SshipSunBee](https://github.com/SshipSunBee)
+* 장문석: [doorrock](https://github.com/doorrock)
 
 ## 목록
 
@@ -13,3 +13,8 @@
 
 ### 번역 방법
 프로젝트 번역 방법 Wiki 발췌하여 번역
+
+## 타임라인
+
+
+[[ images/timeline.png ]]

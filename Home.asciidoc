@@ -1,5 +1,6 @@
 ## 타임라인
-![timeline](https://17-1-skku-oss.github.io/126B/images/timeline.png)
+
+![Tiled](https://17-1-skku-oss.github.io/126B/images/timeline.png)
 
 ## 목록
 
